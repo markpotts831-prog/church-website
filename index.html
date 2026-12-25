@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>First Baptist Church of Ashtabula</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="First Baptist Church of Ashtabula, 4353 Park Avenue. Sunday School 9:30 am, worship 10:45 am. Everyone is welcome.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="preview">Design preview. Forms and giving are not connected yet: nothing you enter is sent or charged.</p>
+
+<header class="top">
+  <a class="name" href="#/">First Baptist Church <span>of Ashtabula</span></a>
+  <button id="menu-button" class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#/believe">We believe</a>
+    <a href="#/programs">Programs</a>
+    <a href="#/events">Events</a>
+    <a href="#/sermons">Sermons</a>
+    <a href="#/news">News</a>
+    <a href="#/contact">Contact</a>
+    <a class="button" href="#/give">Give</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section data-page="">
+  <div class="hero">
+    <div class="hero-picture"><img src="church-drawing.jpg" width="1774" height="887" alt="Pen and ink drawing of the First Baptist Church of Ashtabula building"></div>
+    <div class="hero-text">
+      <h1>You are welcome here this Sunday</h1>
+      <dl class="times">
+        <dt>8:30 am</dt><dd>Breakfast</dd>
+        <dt>9:30 am</dt><dd>Sunday School</dd>
+        <dt>10:45 am</dt><dd>Worship</dd>
+      </dl>
+      <div><p>4353 Park Avenue, Ashtabula</p>
+      <p class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&destination=4353+Park+Avenue+Ashtabula+OH+44004" target="_blank" rel="noopener">Get directions</a>
+      <a class="button light" href="https://www.youtube.com/channel/UC01wuXfwdatt9lZdmonuw1g" target="_blank" rel="noopener">Watch on YouTube</a></p></div>
+    </div>
+
+  </div>
+
+  <div class="band split">
+    <div><h2>Coming up</h2><ul id="home-events" class="events"></ul><p><a href="#/events">All events</a></p></div>
+    <div><h2>Latest message</h2><div id="home-sermon"></div><p><a href="#/sermons">All sermons</a></p></div>
+  </div>
+
+  <div class="band deep split">
+    <div><h2>December Care &amp; Share</h2><p class="lead">We are collecting hats, gloves and scarves. Bring yours to church this month.</p></div>
+    <div><h2>Let us pray for you</h2><p class="lead">Call <a href="tel:+14409929836">440-992-9836</a> or send us a note.</p><a class="button light" href="#/contact">Send a prayer request</a></div>
+  </div>
+
+  <div class="band"><h2>Find your place</h2><div id="home-programs" class="programs"></div><p><a href="#/programs">See all programs</a></p></div>
+
+  <div class="band pale"><h2>RightNow Media</h2><p class="lead">Visit our church's video library on RightNow Media. You will need to sign in with your RightNow Media account.</p><a class="button" href="https://app.rightnowmedia.org/en/library/custom/default" target="_blank" rel="noopener">Open RightNow Media</a></div>
+</section>
+
+<section data-page="believe" hidden>
+  <div class="band head"><h1>We believe</h1><p class="lead">All of our teaching and ministry is rooted in the foundational truths of the Bible.</p></div>
+  <div class="band"><dl class="beliefs">
+    <dt>God</dt><dd>There is one eternally existing God who has three distinct persons: God the Father, God the Son, and God the Holy Spirit. He is the creator of all that exists, both visible and invisible, and is therefore worthy of all glory and praise. God is perfect in love, power, holiness, goodness, knowledge, wisdom, justice, and mercy. He is unchangeable and therefore is the same yesterday, today, and tomorrow.</dd>
+    <dt>Jesus</dt><dd>God has revealed himself to us through his son, Jesus Christ, who is the visible image of the invisible God, the holy scriptures, and through all of creation itself.</dd>
+    <dt>Mankind</dt><dd>Humans, both male and female, were created in God's image for His glory. The first humans, Adam and Eve, were created without sin and appointed as caretakers of the rest of God's creations.</dd>
+    <dt>The Fall</dt><dd>When Adam and Eve chose not to obey God, they ceased to be what they were made to be and became distorted images of God. This caused them to fall out of fellowship with God, and fractured all of creation ever since that time.</dd>
+    <dt>Salvation</dt><dd>Jesus Christ came to reconcile us with God. He lived a life without sin and willingly died on the cross to pay the penalty for our transgressions. God raised him from the dead and now, by grace, offers as a free gift eternal life to all who follow Christ, by faith, as their Lord and Savior. That is why salvation can be found in Christ alone.</dd>
+    <dt>The Church</dt><dd>The Church is meant to be the visible body of Christ, sent into the world to glorify God and proclaim the gospel of Jesus Christ.</dd>
+    <dt>The Resurrection</dt><dd>Jesus Christ is returning one day to judge both the living and the dead and to usher in the fullness of God's kingdom on earth.</dd>
+  </dl><p>Adapted from <a href="https://firstbaptistcleveland.com/what-we-believe" target="_blank" rel="noopener">First Baptist Cleveland</a>.</p></div>
+</section>
+
+<section data-page="programs" hidden>
+  <div class="band head"><h1>Programs</h1><p class="lead">Everyone is welcome. Sign up so we know to expect you.</p></div>
+  <div class="band"><div class="filters" id="program-filters" role="group" aria-label="Show programs for"></div><div id="all-programs" class="programs"></div></div>
+  <div class="band pale"><h2>Those who serve</h2><div class="three">
+    <div><h3>Deacons</h3><p>With the pastor, the deacons care for worship and special programs, prayer, the Lord's Supper, evangelism, baptism, benevolences and visitation.</p></div>
+    <div><h3>Deaconesses</h3><p>The deaconesses support prayer, communion preparation, baptism candidates, visitation, funeral ministry, greeting and social activities.</p></div>
+    <div><h3>Board of Christian Education</h3><p>The board oversees the church school and missions education, events and recreation, camp, the library and the nursery.</p></div>
+  </div></div>
+</section>
+
+<section data-page="events" hidden>
+  <div class="band head"><h1>Events</h1><p class="lead">Breakfast, Sunday School and worship every Sunday. Bible study on Thursdays.</p></div>
+  <div class="band"><ul id="all-events" class="events"></ul></div>
+</section>
+
+<section data-page="sermons" hidden>
+  <div class="band head"><h1>Sermons</h1><p class="lead">Missed a Sunday? Watch it here.</p></div>
+  <div class="band"><div class="sermon-tools"><div><label for="sermon-search">Search by title, speaker or scripture</label><input id="sermon-search" type="search"></div><div><label for="sermon-order">Order</label><select id="sermon-order"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div></div><p id="sermon-count" role="status"></p><ul id="all-sermons" class="sermons"></ul></div>
+</section>
+
+<section data-page="news" hidden>
+  <div class="band head"><h1>News</h1><p class="lead">Updates from the church family.</p></div>
+  <div class="band"><div id="all-news" class="news"></div><p><a href="#/post">Staff: see how posting will work</a></p></div>
+</section>
+
+<section data-page="post" hidden>
+  <div class="band head"><h1>Write once, post everywhere</h1><p class="lead">A demonstration of the staff screen. On the finished site this sits behind a login.</p></div>
+  <div class="band split">
+    <form id="post-form">
+      <label for="post-title">Title</label><input id="post-title" value="December Care & Share">
+      <label for="post-body">Message</label><textarea id="post-body" rows="6">We are collecting hats, gloves and scarves this month. Bring yours to church any Sunday in December.</textarea>
+      <label class="check"><input id="post-photo" type="checkbox" checked> Includes a photo</label>
+      <fieldset><legend>Also share to</legend>
+        <label class="check"><input id="to-facebook" type="checkbox" checked> Facebook</label>
+        <label class="check"><input id="to-instagram" type="checkbox" checked> Instagram</label>
+        <label class="check"><input id="to-x" type="checkbox" checked> X</label>
+      </fieldset>
+      <button class="button">Publish</button><p id="post-result" role="status"></p>
+    </form>
+    <div><h2>What people will see</h2><div id="post-previews"></div></div>
+  </div>
+</section>
+
+<section data-page="give" hidden>
+  <div class="band head"><h1>Give</h1><p class="lead">Your gifts support the ministry of First Baptist Church of Ashtabula.</p></div>
+  <div class="band split">
+    <form id="give-form">
+      <fieldset><legend>Amount</legend><div class="choices" id="give-amounts"></div>
+      <label for="give-other">Other amount, in dollars</label><input id="give-other" type="number" min="1" step="0.01" inputmode="decimal"></fieldset>
+      <label for="give-fund">Give to</label><select id="give-fund"><option>General fund</option><option>Outreach</option><option>Turner Ministry</option></select>
+      <label for="give-often">How often</label><select id="give-often"><option value="">One time</option><option value=" every week">Every week</option><option value=" every month">Every month</option></select>
+      <button class="button">Continue</button><p id="give-result" role="status"></p>
+    </form>
+    <div><h2>Other ways to give</h2><h3>In person</h3><p>Place your gift in the offering on Sunday morning.</p><h3>By mail</h3><p>First Baptist Church of Ashtabula<br>4353 Park Avenue<br>Ashtabula, Ohio 44004</p><h3>By PayPal</h3><p>Send to treasurer@fbcbula.org and note the designation, such as Turner Ministry or Outreach.</p></div>
+  </div>
+</section>
+
+<section data-page="contact" hidden>
+  <div class="band head"><h1>Contact us</h1><p class="lead">Ask a question, plan a visit or share a prayer request.</p></div>
+  <div class="band split">
+    <form id="contact-form">
+      <label for="contact-name">Your name</label><input id="contact-name" autocomplete="name" required>
+      <label for="contact-email">Email</label><input id="contact-email" type="email" autocomplete="email" required>
+      <label for="contact-about">This is about</label><select id="contact-about"><option>A prayer request</option><option>Visiting on Sunday</option><option>Something else</option></select>
+      <label for="contact-message">Message</label><textarea id="contact-message" rows="5" required></textarea>
+      <button class="button">Send</button><p id="contact-result" role="status"></p>
+    </form>
+    <div><h2>Find us</h2><p>4353 Park Avenue<br>Ashtabula, Ohio 44004</p><p><a href="tel:+14409929836">440-992-9836</a></p><h3>Pastor Mark Potts</h3><p><a href="mailto:pastor@fbcbula.org">pastor@fbcbula.org</a></p><h3>Church office</h3><p><a href="mailto:secretaryfbcbula@gmail.com">secretaryfbcbula@gmail.com</a></p></div>
+  </div>
+</section>
+</main>
+
+<footer class="band deep split">
+  <div><strong>First Baptist Church of Ashtabula</strong><p>4353 Park Avenue, Ashtabula, Ohio 44004<br><a href="tel:+14409929836">440-992-9836</a></p></div>
+  <div><p>Sunday breakfast 8:30 am<br>Sunday School 9:30 am<br>Worship 10:45 am</p><p><a href="https://www.youtube.com/channel/UC01wuXfwdatt9lZdmonuw1g" target="_blank" rel="noopener">YouTube</a><br><a href="https://app.rightnowmedia.org/en/library/custom/default" target="_blank" rel="noopener">RightNow Media</a></p></div>
+</footer>
+
+<dialog id="signup" aria-labelledby="signup-title">
+  <form id="signup-form">
+    <h2 id="signup-title"></h2><p id="signup-when"></p>
+    <label for="signup-name">Your name</label><input id="signup-name" autocomplete="name" required>
+    <label for="signup-email">Email</label><input id="signup-email" type="email" autocomplete="email" required>
+    <label for="signup-phone">Phone (optional)</label><input id="signup-phone" type="tel" autocomplete="tel">
+    <div id="signup-child"><label for="signup-child-name">Child's first name</label><input id="signup-child-name"><label for="signup-notes">Allergies or anything we should know (optional)</label><input id="signup-notes"></div>
+    <p id="signup-result" role="status"></p>
+    <p class="actions"><button class="button" id="signup-send">Register</button><button class="button plain" type="button" id="signup-close">Close</button></p>
+  </form>
+</dialog>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
